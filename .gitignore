@@ -1,3 +1,4 @@
 .codex
 .venv
 */*.csv
+*/catboost_info
